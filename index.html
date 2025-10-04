@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nasinu Tents - Home</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f4;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Header */
+    header {
+      background: #1A237E; /* royal blue */
+      color: white;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 26px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      margin: 0;
+      padding: 0;
+      flex-wrap: wrap;
+    }
+
+    nav li {
+      margin: 0 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* Hero Section with Royal Blue → Hot Red Gradient */
+    .hero {
+      background: linear-gradient(to right, #1A237E, #FF0000); /* royal blue → hot red */
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      margin: 0 0 15px 0;
+    }
+
+    .hero p {
+      font-size: 20px;
+      margin: 0 0 25px 0;
+    }
+
+    .btn-hero {
+      display: inline-block;
+      background: #1A237E; /* royal blue button */
+      color: white;
+      text-decoration: none;
+      padding: 12px 25px;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .btn-hero:hover {
+      background: #0D1535;
+    }
+
+    /* Main Content */
+    main {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 30px 25px;
+      margin-bottom: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    .card h2 {
+      color: #1A237E; /* royal blue */
+      font-size: 28px;
+      margin-top: 0;
+      margin-bottom: 15px;
+    }
+
+    .card p {
+      font-size: 17px;
+      margin: 12px 0;
+    }
+
+    .services-overview ul {
+      padding-left: 20px;
+    }
+
+    .services-overview li {
+      margin-bottom: 10px;
+      font-size: 16px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #1A237E;
+      color: white;
+      font-size: 14px;
+      margin-top: 50px;
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 36px;
+      }
+      .hero p {
+        font-size: 18px;
+      }
+      .card h2 {
+        font-size: 24px;
+      }
+      .card p, .services-overview li {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+<body class="homepage">
+
+<header>
+  <h1>Nasinu Tents</h1>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="history.html">History</a></li>
+      <li><a href="company-profile.html">Company Profile</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="vacancies.html">Vacancies</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Transform Your Events</h1>
+  <p>Elegant, Professional Tent & Event Solutions Across Fiji</p>
+  <a href="contact.html" class="btn-hero">Get a Quote</a>
+</section>
+
+<main>
+  <div class="card">
+    <h2>Welcome to Nasinu Tents</h2>
+    <p>We provide high-quality tents and event equipment to make every occasion special. From weddings to corporate events, our team ensures your event runs smoothly and looks spectacular.</p>
+  </div>
+
+  <div class="card services-overview">
+    <h2>Our Services</h2>
+    <ul>
+      <li><strong>Tent Rental:</strong> High-profile tents and frame tents for all occasions.</li>
+      <li><strong>Event Equipment:</strong> Chairs, tables, food warmers, and juice dispensers.</li>
+      <li><strong>Custom Solutions:</strong> Tailored event setup with consultation and on-site installation.</li>
+      <li><strong>Free Delivery & Setup:</strong> Hassle-free, professional installation.</li>
+    </ul>
+  </div>
+</main>
+
+<footer>
+  &copy; 2025 Nasinu Tents. All rights reserved.
+</footer>
+
+</body>
+</html>

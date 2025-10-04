@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nasinu Tents - Gallery</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f4;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Header */
+    header {
+      background: #1A237E;
+      color: white;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 26px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      margin: 0;
+      padding: 0;
+      flex-wrap: wrap;
+    }
+
+    nav li {
+      margin: 0 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(to right, #1A237E, #FF0000);
+      color: white;
+      text-align: center;
+      padding: 100px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      margin: 0 0 10px 0;
+    }
+
+    .hero p {
+      font-size: 20px;
+      margin: 0;
+    }
+
+    /* Main Content */
+    main {
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    .carousel-container {
+      position: relative;
+      overflow: hidden;
+      margin: 0 auto;
+      max-width: 100%;
+    }
+
+    .carousel-track {
+      display: flex;
+      transition: transform 0.5s ease-in-out;
+    }
+
+    .carousel-track img {
+      width: calc(100% / 3);
+      border-radius: 10px;
+      margin: 0 5px;
+      object-fit: cover;
+      height: 300px;
+      cursor: pointer;
+    }
+
+    .carousel-btn {
+      cursor: pointer;
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 36px;
+      color: white;
+      padding: 10px;
+      border-radius: 50%;
+      background-color: rgba(0,0,0,0.5);
+      user-select: none;
+    }
+
+    .prev-btn { left: 10px; }
+    .next-btn { right: 10px; }
+
+    .carousel-btn:hover {
+      background-color: rgba(0,0,0,0.8);
+    }
+
+    /* Lightbox Styles */
+    .lightbox-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.85);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.3s;
+    }
+
+    .lightbox-overlay.active {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .lightbox-overlay img {
+      max-width: 90%;
+      max-height: 90%;
+      border-radius: 12px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.5);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #1A237E;
+      color: white;
+      font-size: 14px;
+      margin-top: 50px;
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 36px;
+      }
+      .hero p {
+        font-size: 18px;
+      }
+      .carousel-track img {
+        width: 100%;
+        height: 250px;
+        margin: 0;
+      }
+    }
+  </style>
+</head>
+<body class="gallery-page">
+
+<header>
+  <h1>Nasinu Tents</h1>
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="history.html">History</a></li>
+      <li><a href="company-profile.html">Company Profile</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="vacancies.html">Vacancies</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Gallery</h1>
+  <p>See Our Event Setups and Equipment in Action</p>
+</section>
+
+<main>
+  <div class="carousel-container">
+    <span class="carousel-btn prev-btn">&#10094;</span>
+    <div class="carousel-track">
+      <img src="assets/highprofiletent1.jpg" alt="Event Setup 1">
+      <img src="assets/highprofiletent2.jpg" alt="Event Setup 2">
+      <img src="assets/highprofiletent3.jpg" alt="Event Setup 3">
+      <img src="assets/steelframetent4.jpg" alt="Event Setup 4">
+      <img src="assets/steelframetent5.jpg" alt="Event Setup 5">
+      <img src="assets/newtableschairs6.jpg" alt="Event Setup 6">
+      <img src="assets/plasticchairs.jpg" alt="Event Setup 7">
+      <img src="assets/steelframechairs7.jpg" alt="Event Setup 8">
+    </div>
+    <span class="carousel-btn next-btn">&#10095;</span>
+  </div>
+</main>
+
+<!-- Lightbox overlay -->
+<div class="lightbox-overlay" id="lightbox">
+  <img src="" alt="Enlarged Image">
+</div>
+
+<footer>
+  &copy; 2025 Nasinu Tents. All rights reserved.
+</footer>
+
+<script>
+  const track = document.querySelector('.carousel-track');
+  const images = Array.from(track.children);
+  const prevBtn = document.querySelector('.prev-btn');
+  const nextBtn = document.querySelector('.next-btn');
+
+  const visibleCount = 3;
+  let currentIndex = 0;
+  const totalImages = images.length;
+
+  function updateCarousel() {
+    const slideWidth = images[0].getBoundingClientRect().width + 10;
+    track.style.transform = `translateX(-${currentIndex * slideWidth}px)`;
+  }
+
+  prevBtn.addEventListener('click', () => {
+    currentIndex = (currentIndex - 1 + totalImages) % totalImages;
+    if (currentIndex > totalImages - visibleCount) currentIndex = totalImages - visibleCount;
+    updateCarousel();
+  });
+
+  nextBtn.addEventListener('click', () => {
+    currentIndex = (currentIndex + 1) % totalImages;
+    if (currentIndex > totalImages - visibleCount) currentIndex = 0;
+    updateCarousel();
+  });
+
+  // Auto slideshow every 10 seconds
+  setInterval(() => { nextBtn.click(); }, 10000);
+
+  // Lightbox functionality
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = lightbox.querySelector('img');
+
+  images.forEach(img => {
+    img.addEventListener('click', () => {
+      lightboxImg.src = img.src;
+      lightbox.classList.add('active');
+    });
+  });
+
+  lightbox.addEventListener('click', () => {
+    lightbox.classList.remove('active');
+  });
+</script>
+
+</body>
+</html>
